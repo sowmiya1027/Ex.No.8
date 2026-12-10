@@ -65,7 +65,7 @@ To demonstrate the ability of text-to-image generation tools to reproduce an exi
 Create an image  of waterfall in a forest
 
 ### Generated Image
-<img width="864" height="700" alt="image" src="https://github.com/user-attachments/assets/2c2be720-7644-4782-a30d-38615f9443bb" />
+<img width="550" height="480" alt="image" src="https://github.com/user-attachments/assets/2c2be720-7644-4782-a30d-38615f9443bb" />
 
 
 ### Refined Prompt
@@ -73,7 +73,8 @@ Create an image of a beautiful waterfall flowing through a deep green forest. Ta
 
 
 ### Generated Image
-<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/43957b4d-9055-4e46-82f0-a609db12ffec" />
+<img width="652" height="497" alt="image" src="https://github.com/user-attachments/assets/09d184b7-a9fb-43ce-afaa-15081a2e6941" />
+
 
 ## Comparison Report
 
@@ -105,7 +106,7 @@ Create an image of a beautiful waterfall flowing through a deep green forest. Ta
 ## Concept - Magical Treehouse
 
 ## **14. Reference Image**
-<img width="800" height="750" alt="image" src="https://github.com/user-attachments/assets/e94ecfe9-8e46-4a88-a5dd-78556a4dc147" />
+<img width="800" height="650" alt="image" src="https://github.com/user-attachments/assets/e94ecfe9-8e46-4a88-a5dd-78556a4dc147" />
 
 
 ## Reference Image Analysis
@@ -128,7 +129,7 @@ Create an image of a beautiful waterfall flowing through a deep green forest. Ta
 Create a beautiful magical wooden treehouse in a forest at night, decorated with glowing lights and surrounded by flowers and trees.
 
 ### Generated Image
-<img width="864" height="750" alt="image" src="https://github.com/user-attachments/assets/4e5d4040-0a3e-4e99-8d17-fb2a697af6f0" />
+<img width="864" height="650" alt="image" src="https://github.com/user-attachments/assets/4e5d4040-0a3e-4e99-8d17-fb2a697af6f0" />
 
 
 ### Refined Prompt
@@ -136,7 +137,7 @@ Create a beautiful magical wooden treehouse in a forest at night, decorated with
 Create an image of a wooden treehouse built high up in a big old tree at night. The windows should have warm golden lights, and hanging lanterns should decorate the branches. A stone pathway and wooden steps should lead to a small wooden door at the bottom of the tree. Another wooden staircase should go up to the treehouse. Pink, yellow and white flowers should grow in the green grass around the tree. The background should have a dark blue sky with tiny stars and a bright crescent moon. Make the image look like a magical storybook illustration with bright colors, clear details and 4K quality.
 
 ### Generated Image
-<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/05df528d-1b77-4f19-acfe-dcf491ddc92a" />
+<img width="850" height="650" alt="image" src="https://github.com/user-attachments/assets/05df528d-1b77-4f19-acfe-dcf491ddc92a" />
 
 
 
