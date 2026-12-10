@@ -1,4 +1,4 @@
-<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/637a9a6d-4465-4953-917f-632643ff9f2c" /># Exp 8: Reproducing an Image Using Prompts for Image Generation
+# Exp 8: Reproducing an Image Using Prompts for Image Generation
 ## Date : 10/12/2026
 ## Name: Sowmiya R
 ## Reg. No: 212225040420 
@@ -65,7 +65,7 @@ To demonstrate the ability of text-to-image generation tools to reproduce an exi
 Create an image  of waterfall in a forest
 
 ### Generated Image
-<img width="864" height="1152" alt="image" src="https://github.com/user-attachments/assets/2c2be720-7644-4782-a30d-38615f9443bb" />
+<img width="864" height="700" alt="image" src="https://github.com/user-attachments/assets/2c2be720-7644-4782-a30d-38615f9443bb" />
 
 
 ### Refined Prompt
@@ -105,7 +105,7 @@ Create an image of a beautiful waterfall flowing through a deep green forest. Ta
 ## Concept - Magical Treehouse
 
 ## **14. Reference Image**
-<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/e94ecfe9-8e46-4a88-a5dd-78556a4dc147" />
+<img width="800" height="750" alt="image" src="https://github.com/user-attachments/assets/e94ecfe9-8e46-4a88-a5dd-78556a4dc147" />
 
 
 ## Reference Image Analysis
@@ -128,7 +128,7 @@ Create an image of a beautiful waterfall flowing through a deep green forest. Ta
 Create a beautiful magical wooden treehouse in a forest at night, decorated with glowing lights and surrounded by flowers and trees.
 
 ### Generated Image
-<img width="864" height="1152" alt="image" src="https://github.com/user-attachments/assets/4e5d4040-0a3e-4e99-8d17-fb2a697af6f0" />
+<img width="864" height="750" alt="image" src="https://github.com/user-attachments/assets/4e5d4040-0a3e-4e99-8d17-fb2a697af6f0" />
 
 
 ### Refined Prompt
